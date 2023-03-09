@@ -1,5 +1,8 @@
 # General Information
 ##  What is Project CombinedArms?
+Project CombinedArms or PCA for short is a collection of scripts to create simple multiplayer or singleplayer scenarios which are adiffernet everytime. The system is based on a simple Capture the Point(s) game mode where you as a player have the possibility to attack one or more targets on the map with your friends and with AI. The sense here is that commands are given through the script system which commands both players and bots. It offers the player an immersive gaming experience due to managed logistics, transport and battle form infantry to close air support.
+
+The basic goal was to build such an operation in the editor with only a few steps. Therefore, PCA requires only a few markers (for now at least 3) on the map and already starts an immersive battle in which units are automatically spawned, transported and commanded. Due to the Scriptform it can be applied to every map no matter the size, but keep in mind that AI troops consume very much computing power especially on larger scale.
 
 
 ##  How to install it
@@ -9,8 +12,25 @@
 4. (optional) if you already hav an "mssion.sqm" or "initServer.sqf" copy the code of my files and merge it into yours
 
 ## How to use it
+After the successfull installation the script is already activeted. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
+Before the first startup you need to place at least 3 Markers on the map: Base_Bluefor, Base_Opfor and one City. 
+### Cities
+Cities are the main objectives in PCA. You can place as many of them as you like but you need at least one. The markername of the Cities is a bit complicated but it contais several informations about the objective. 
+Bluprint:
+city_Cityname_Size_Status_PrioBlue_PrioOpf
 
+* city: its important to have this string at the first place to make PCA notice and identify it as a city
+* Cityname: can be any random string and can contain spaces but no underscores
+* Size: can be "big" or "small" determains the objective radius, how many ressources are spawned and the priority
+* Status: tells the system the start status reccomendet to set it to "empty" other Possibilites are "BlueC" -> Blufor captured and "OpfC" -> Opfor captured
+* PrioBlue: number 1-3 the higher the number the higher the Priority for Blufor defalt "" -> System will automatially apply a priority
+* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor defalt "" -> System will automatially apply a priority
+
+example with inserted values:
+city_Agios Dionysios_big_empty_""_""
 
 # Functions
+
+# Limitations
 
 # What is planned?
