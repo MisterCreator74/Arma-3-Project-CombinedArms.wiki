@@ -23,11 +23,11 @@ city_Cityname_Size_Status_PrioBlue_PrioOpf
 * Cityname: can be any random string and can contain spaces but no underscores
 * Size: can be "big" or "small" determains the objective radius, how many ressources are spawned and the priority
 * Status: tells the system the start status reccomendet to set it to "empty" other Possibilites are "BlueC" -> Blufor captured and "OpfC" -> Opfor captured
-* PrioBlue: number 1-3 the higher the number the higher the Priority for Blufor defalt "" -> System will automatially apply a priority
-* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor defalt "" -> System will automatially apply a priority
+* PrioBlue: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatially apply a priority
+* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatially apply a priority
 
 example with inserted values:
-city_Agios Dionysios_big_empty_""_""
+city_Agios Dionysios_big_empty_ _ 
 
 # Functions
 
