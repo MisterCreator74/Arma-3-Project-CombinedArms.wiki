@@ -7,4 +7,9 @@ Welcome to the Arma-3-Project-CombinedArmrs wiki!
 ##  How to install it
 
 
-### How to use it
+## How to use it
+
+
+# Functions
+
+# What is planned?
