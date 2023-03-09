@@ -19,7 +19,7 @@ After placing all markers you should see following Notifications in the Chat:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/t2gvwWZ/Startup-Notification.png" alt="Startup-Notification" border="0"></a>
 
-For further Debug Ifnos you can enable show_debug_hints in the main_settings.sqf then you should see following debugmenu:
+For further Debug Ifnos you can enable show_debug_hints in the main_settings.sqf then you should see following debugmenu (Menu entries might change depending on the version):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/5KTW6pR/Debugmenu.png" alt="Debugmenu" border="0"></a>
  
