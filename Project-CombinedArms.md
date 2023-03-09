@@ -15,7 +15,7 @@ The basic goal was to build such an operation in the editor with only a few step
 After the successfull installation the script is already activeted. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
 Before the first startup you need to place at least 3 Markers on the map: Base_Bluefor, Base_Opfor and one City.
 
-![Startup Notification](https://ibb.co/jwmQ91V)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/t2gvwWZ/Startup-Notification.png" alt="Startup-Notification" border="0"></a>
  
 ### Cities
 Cities are the main objectives in PCA. You can place as many of them as you like but you need at least one. The markername of the Cities is a bit complicated but it contais several informations about the objective. 
