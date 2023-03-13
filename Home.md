@@ -38,6 +38,11 @@ city_Cityname_Size_Status_PrioBlue_PrioOpf
 example with inserted values:
 city_Agios Dionysios_big_empty_ _ 
 
+
+## What happens on the startup?
+
+after PCA is successfully installed into your main missions folders and all settings are made correctly you can start the mission. When the mission is started PCA takes some seconds ([startup_delay](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)) to initialize. During the initialization phase, some messages are displayed at the bottom left of the sidechat. If errors occur, they will also be displayed there. In addition all markers are beeing sorted and cities as well as bases are identified by the markers. Then the GroupType system assigns a group type to every squad. After that the order system will start to give orders to every squad. The squadleader is able to decline that orders and also change the grouptype via the interaction menu.
+
 ## Different Settings and their usecases:
 [find the different settings here](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)
 
