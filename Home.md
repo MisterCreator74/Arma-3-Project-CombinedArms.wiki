@@ -38,6 +38,9 @@ city_Cityname_Size_Status_PrioBlue_PrioOpf
 example with inserted values:
 city_Agios Dionysios_big_empty_ _ 
 
+### Different Settings and their usecases:
+
+
 # Functions
 
 # Limitations
