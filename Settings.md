@@ -1,3 +1,4 @@
+#General Settings
 ## Debug Settings
 show_debug_hints     -> enables debug hints in gerenal, in beta phase some hints might not be deactivated (default: false)
 
@@ -18,6 +19,16 @@ use_AI -> enables AI spawning and automatic respawning/refilling up to the AI ma
 
 use_setVariableWorkaround -> not in use in V 1.1.0
 
+
+## Addons 
 use_CaptureMarkers -> plugin for accessibility to the gameplay, shows colored markers on the map, not working in V1.1.0
 
+use_playerKick -> automatically shows players a hint and kicks them when friendly fire to other players, server password requiered
 
+use_random_events -> plugin for sidemissions, not integrated in V1.1.0
+
+use_dynamic_ressources -> plugin for dynamic fuel, ammo and supplies in the Base, not integrated in V1.1.0
+
+
+
+# AI Settings
