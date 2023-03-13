@@ -47,3 +47,8 @@ city_Agios Dionysios_big_empty_ _
 # Limitations
 
 # What is planned?
+
+* major function expensions to command all group typs
+* player ability to stop auto orders
+* integration for dynamic ressources
+* integration for random events
