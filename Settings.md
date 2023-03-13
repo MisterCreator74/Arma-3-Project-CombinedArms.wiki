@@ -23,7 +23,7 @@ use_setVariableWorkaround -> not in use in V 1.1.0
 ## Addons 
 use_CaptureMarkers -> plugin for accessibility to the gameplay, shows colored markers on the map, not working in V1.1.0
 
-use_playerKick -> automatically shows players a hint and kicks them when friendly fire to other players, server password requiered
+use_playerKick -> automatically shows players a hint and kicks them when friendly fire to other players is detected, server password requiered for kicking
 
 use_random_events -> plugin for sidemissions, not integrated in V1.1.0
 
