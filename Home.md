@@ -9,7 +9,7 @@ The basic goal was to build such an operation in the editor with only a few step
 1. create a new Arma 3 Mission in the Editor
 2. download all the files of the project by cloning the reposetory
 3. copy all the files into your main mission folder (located at C/Documents/Arma3/missions or C/Documents/Arma3 - Other Profiles/yourProfileName/missions/yourMissionName)
-4. (optional) if you already hav an "mssion.sqm" or "initServer.sqf" copy the code of my files and merge it into yours
+4. (optional) if you already hav an "mission.sqm" or "initServer.sqf" copy the code of my files and merge it into yours
 
 ## How to use it
 After the successfull installation the script is already activeted. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
@@ -49,7 +49,21 @@ after PCA is successfully installed into your main missions folders and all sett
 
 # Functions
 
+* automatic city and base identification trough markers
+* automatic group type assignment
+* automatic AI spawning and refilling
+* automatic order system (partly completed)
+* automatic odering of newly spawned troops (zeus integration) -> you can spawn any type of troopy via zeus and they will be ordered like the others
+* manual group type changing for each squadleader
+* manual oder canceling (not MP ready in V1.1.0)
+
+
+
 # Limitations
+
+since i´m only a hobby programmer i´m not able to do much at this project, so the progress is very little everytime. Furthermore i´m not really good at programming and need hours to fix small erros or to program small functions If you want to help then every help is welcome.
+
+most limitations for now are bugs and not finished or functional code but since i´m programming with arma AI there is a pretty big problem with the number of soldiers on the field. It mainly depends on your hardware what kind of szenario with how many soldiers you pc can run without lagging, so keep in mind to don´t set the max_AI_troops to high.
 
 # What is planned?
 
