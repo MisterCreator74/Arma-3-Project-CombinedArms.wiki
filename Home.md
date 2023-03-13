@@ -65,9 +65,12 @@ since i´m only a hobby programmer i´m not able to do much at this project, so 
 
 most limitations for now are bugs and not finished or functional code but since i´m programming with arma AI there is a pretty big problem with the number of soldiers on the field. It mainly depends on your hardware what kind of szenario with how many soldiers you pc can run without lagging, so keep in mind to don´t set the max_AI_troops to high.
 
-# What is planned?
+# What is comming next / what is planned?
 
-* major function expensions to command all group typs
-* player ability to stop auto orders
-* integration for dynamic ressources
+* ability for squad leaders to disable auto orders
+* complete rewrite for the infantry order system (ghosting)
+* adding the order system for all other classes
+* integration for dynamic ressources and corresponding ai actions
 * integration for random events
+* ?close quater battle system?
+* various realism feautures
