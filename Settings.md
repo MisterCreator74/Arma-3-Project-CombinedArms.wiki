@@ -1,4 +1,4 @@
-#General Settings
+# General Settings
 ## Debug Settings
 show_debug_hints     -> enables debug hints in gerenal, in beta phase some hints might not be deactivated (default: false)
 
