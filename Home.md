@@ -39,7 +39,7 @@ example with inserted values:
 city_Agios Dionysios_big_empty_ _ 
 
 ## Different Settings and their usecases:
-
+[find the different settings here](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)
 
 
 # Functions
