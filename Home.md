@@ -55,6 +55,7 @@ after PCA is successfully installed into your main missions folders and all sett
 * automatic order system (partly completed)
 * automatic odering of newly spawned troops (zeus integration) -> you can spawn any type of troopy via zeus and they will be ordered like the others
 * manual group type changing for each squadleader
+* manual enabling auto orders for each squadleader
 * manual oder canceling (not MP ready in V1.1.0)
 
 
@@ -67,7 +68,6 @@ most limitations for now are bugs and not finished or functional code but since 
 
 # What is comming next / what is planned?
 
-* ability for squad leaders to disable auto orders
 * complete rewrite for the infantry order system (ghosting)
 * adding the order system for all other classes
 * integration for dynamic ressources and corresponding ai actions
