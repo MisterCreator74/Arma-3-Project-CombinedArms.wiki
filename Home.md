@@ -57,6 +57,7 @@ after PCA is successfully installed into your main missions folders and all sett
 * manual group type changing for each squadleader
 * manual enabling auto orders for each squadleader
 * manual oder canceling (not MP ready in V1.1.0)
+* option to enable capture markers -> show live on the map the city status (black = empty, blue = Blufor captured, red = Opfor captured, green = contested)
 
 
 
