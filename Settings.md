@@ -17,8 +17,6 @@ use_AIOrders -> enables the Script order system which autmatically asigns orders
 
 use_AI -> enables AI spawning and automatic respawning/refilling up to the AI max limit
 
-use_setVariableWorkaround -> not in use in V 1.1.0
-
 
 ## Addons 
 use_CaptureMarkers -> plugin for accessibility to the gameplay, shows colored markers on the map
