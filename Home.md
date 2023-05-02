@@ -18,6 +18,9 @@ Before the first startup you need to place at least 3 Markers on the map: Base_B
 After placing all markers you should see the following Notifications in the Chat:
 
 ![](https://i.ibb.co/TYqWr5C/Startup-Notification.png)
+
+(the number of recognized cities may vary depending on your setup)
+
 For further Debug Infos you can enable show_debug_hints in the main_settings.sqf then you should see following debug menu (Menu entries might change depending on the version):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/5KTW6pR/Debugmenu.png" alt="Debugmenu" border="0"></a>
