@@ -17,7 +17,7 @@ Before the first startup you need to place at least 3 Markers on the map: Base_B
 
 After placing all markers you should see the following Notifications in the Chat:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/t2gvwWZ/Startup-Notification.png" alt="Startup-Notification" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://ibb.co/rFfdvJW" alt="Startup-Notification" border="0"></a>
 
 For further Debug Infos you can enable show_debug_hints in the main_settings.sqf then you should see following debug menu (Menu entries might change depending on the version):
 
