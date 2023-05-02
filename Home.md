@@ -9,31 +9,31 @@ The basic goal was to build such an operation in the editor with only a few step
 1. create a new Arma 3 Mission in the Editor
 2. download all the files of the project by cloning the reposetory
 3. copy all the files into your main mission folder (located at C/Documents/Arma3/missions or C/Documents/Arma3 - Other Profiles/yourProfileName/missions/yourMissionName)
-4. (optional) if you already hav an "mission.sqm" or "initServer.sqf" copy the code of my files and merge it into yours
+4. (optional) if you already have a "mission.sqm" or "initServer.sqf" copy the code of my files and merge it into yours
 
 ## How to use it
-After the successfull installation the script is already activeted. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
+After the successful installation the script is already activated. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
 Before the first startup you need to place at least 3 Markers on the map: Base_Bluefor, Base_Opfor and one City.
 
-After placing all markers you should see following Notifications in the Chat:
+After placing all markers you should see the following Notifications in the Chat:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/t2gvwWZ/Startup-Notification.png" alt="Startup-Notification" border="0"></a>
 
-For further Debug Ifnos you can enable show_debug_hints in the main_settings.sqf then you should see following debugmenu (Menu entries might change depending on the version):
+For further Debug Infos you can enable show_debug_hints in the main_settings.sqf then you should see following debug menu (Menu entries might change depending on the version):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/5KTW6pR/Debugmenu.png" alt="Debugmenu" border="0"></a>
  
 ### Cities
-Cities are the main objectives in PCA. You can place as many of them as you like but you need at least one. The markername of the Cities is a bit complicated but it contais several informations about the objective. 
-Bluprint:
+Cities are the main objectives in PCA. You can place as many of them as you like but you need at least one. The marker name of the Cities is a bit complicated but it contains several information about the objective. 
+Blueprint:
 city_Cityname_Size_Status_PrioBlue_PrioOpf
 
 * city: its important to have this string at the first place to make PCA notice and identify it as a city
 * Cityname: can be any random string and can contain spaces but no underscores
-* Size: can be "big" or "small" determains the objective radius, how many ressources are spawned and the priority
-* Status: tells the system the start status reccomendet to set it to "empty" other Possibilites are "BlueC" -> Blufor captured and "OpfC" -> Opfor captured
+* Size: can be "big" or "small" determains the objective radius, how many resources are spawned and the priority
+* Status: tells the system the start status recommended setting it to "empty" other Possibilities are "BlueC" -> Blufor captured and "OpfC" -> Opfor captured
 * PrioBlue: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatially apply a priority
-* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatially apply a priority
+* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatically apply a priority
 
 example with inserted values:
 city_Agios Dionysios_big_empty_ _ 
