@@ -54,12 +54,16 @@ after PCA is successfully installed into your main missions folders and all sett
 * automatic city and base identification trough markers
 * automatic group type assignment
 * automatic AI spawning and refilling
-* automatic order system (partly completed)
-* automatic odering of newly spawned troops (zeus integration) -> you can spawn any type of troopy via zeus and they will be ordered like the others
-* manual group type changing for each squadleader
-* manual enabling auto orders for each squadleader
-* manual oder canceling (not MP ready in V1.1.0)
+* automatic order system completely rewritten in V1.1.4 (partly completed) 
+* automatic ordering of newly spawned troops (zeus integration) -> you can spawn any type of troops via Zeus and they will be ordered like the others
+* automatic skipping of empty groups for server playability (JIP group leaders will also have leader options)
+* manual group type changing for each squadleader (Multiplayer ready since V1.1.0 client based)
+* manual enabling auto orders for each squadleader (Multiplayer ready since V1.1.1 client based)
+* manual order canceling (Multiplayer ready since V1.1.3 client based)
 * option to enable capture markers -> show live on the map the city status (black = empty, blue = Blufor captured, red = Opfor captured, green = contested)
+
+## Error Messages
+//TBD
 
 
 
