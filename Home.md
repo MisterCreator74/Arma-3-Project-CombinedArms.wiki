@@ -23,7 +23,7 @@ After placing all markers you should see the following Notifications in the Chat
 
 For further Debug Infos you can enable show_debug_hints in the main_settings.sqf then you should see following debug menu (Menu entries might change depending on the version):
 
-![Debug menu](https://i.ibb.co/k3hWRqY/Debugmenu.png)
+![Debug menu](https://i.ibb.co/t3zFr8Q/Debugmenu.png)
  
 ### Cities
 Cities are the main objectives in PCA. You can place as many of them as you like but you need at least one. The marker name of the Cities is a bit complicated but it contains several information about the objective. 
