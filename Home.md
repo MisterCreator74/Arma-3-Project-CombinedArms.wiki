@@ -7,9 +7,9 @@ The basic goal was to build such an operation in the editor with only a few step
 
 ##  How to install it
 1. create a new Arma 3 Mission in the Editor
-2. download all the files of the project by cloning the reposetory
+2. download all the files of the project by cloning the repository
 3. copy all the files into your main mission folder (located at C/Documents/Arma3/missions or C/Documents/Arma3 - Other Profiles/yourProfileName/missions/yourMissionName)
-4. (optional) if you already have a "mission.sqm" or "initServer.sqf" copy the code of my files and merge it into yours
+4. (optional) if you already have a "initServer.sqf" copy the code of my files and merge it into yours 
 
 ## How to use it
 After the successful installation the script is already activated. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
@@ -35,7 +35,7 @@ city_Cityname_Size_Status_PrioBlue_PrioOpf
 * Size: can be "big" or "small" determains the objective radius, how many resources are spawned and the priority
 * Status: tells the system the start status recommended setting it to "empty" other Possibilities are "BlueC" -> Blufor captured and "OpfC" -> Opfor captured
 * PrioBlue: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatially apply a priority
-* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor defalt " " put only one blank -> System will automatically apply a priority
+* PrioOpf: number 1-3 the higher the number the higher the Priority for Blufor default " " put only one blank -> System will automatically apply a priority
 
 example with inserted values:
 city_Agios Dionysios_big_empty_ _ 
@@ -43,7 +43,7 @@ city_Agios Dionysios_big_empty_ _
 
 ## What happens on the startup?
 
-after PCA is successfully installed into your main missions folders and all settings are made correctly you can start the mission. When the mission is started PCA takes some seconds ([startup_delay](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)) to initialize. During the initialization phase, some messages are displayed at the bottom left of the sidechat. If errors occur, they will also be displayed there. In addition all markers are beeing sorted and cities as well as bases are identified by the markers. Then the GroupType system assigns a group type to every squad. After that the order system will start to give orders to every squad. The squadleader is able to decline that orders and also change the grouptype via the interaction menu.
+after PCA is successfully installed into your main missions folders and all settings are made correctly you can start the mission. When the mission is started PCA takes some seconds ([startup_delay](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)) to initialize. During the initialization phase, some messages are displayed at the bottom left of the sidechat. If errors occur, they will also be displayed there. In addition all markers are being sorted and cities as well as bases are identified by the markers. Then the GroupType system assigns a group type to every squad. After that the order system will start to give orders to every squad. The squadleader is able to decline that orders and also change the grouptype via the interaction menu.
 
 ## Different Settings and their usecases:
 [find the different settings here](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)
