@@ -6,10 +6,7 @@ The basic goal was to build such an operation in the editor with only a few step
 
 
 ##  How to install it
-1. create a new Arma 3 Mission in the Editor
-2. download all the files of the project by cloning the repository
-3. copy all the files into your main mission folder (located at C/Documents/Arma3/missions or C/Documents/Arma3 - Other Profiles/yourProfileName/missions/yourMissionName)
-4. (optional) if you already have a "initServer.sqf" copy the code of my files and merge it into yours 
+[setup guide](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/1.-setup-guide#11-detailed-setup-instruction)
 
 ## How to use it
 After the successful installation the script is already activated. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
