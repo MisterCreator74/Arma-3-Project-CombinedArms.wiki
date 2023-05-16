@@ -8,9 +8,10 @@ PCA is based on a cycle system that runs repeatedly. Different scripts use diffe
 
 
 ##  How to install it
-[setup guide](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/1.-setup-guide#11-detailed-setup-instruction)
+[1. setup guide](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/1.-setup-guide#11-detailed-setup-instruction)
 
 ## How to use it
+[2. Ingame use](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/2.-Ingame-use)
 After the successful installation the script is already activated. There is a variety of settings which can be made at the "mainSettings.sqf" there you also can activate and deactivate different features of PCA.
 Before the first startup you need to place at least 3 Markers on the map: Base_Bluefor, Base_Opfor and one City.
 
