@@ -33,7 +33,20 @@ after PCA is successfully installed into your main missions folders and all sett
 [find the different settings here](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)
 
 ***
+# Available GroupTypes
 
+with the unfinished alpha versions not all GroupTypes which should be usable will be integrated
+
+infantry
+mechanized infantry - not implemented with v1.1.6
+CAS - partly implemented with v1.1.6 
+tank - partly implemented with v1.1.6 
+transport - partly implemented with v1.1.6 
+air transport - not implemented with v1.1.6 
+attillery - not implemented with v1.1.6 
+
+
+***
 
 # Functions
 
