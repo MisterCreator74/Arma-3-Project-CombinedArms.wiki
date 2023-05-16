@@ -66,8 +66,8 @@ most limitations for now are bugs and not finished or functional code but since 
 # What is coming next / what is planned?
 
 * complete rewrite for the infantry order system (ghosting)
-* adding the order system for all other classes
+* adding the order system for transport, CAS and Tank classes
 * integration for dynamic resources and corresponding ai actions
 * integration for random events
-* ?close quarter battle system?
 * various realism features
+* ?close quarter battle system?
