@@ -29,7 +29,7 @@ after PCA is successfully installed into your main missions folders and all sett
 
 ***
 
-## Different Settings and their use cases:
+## Different Settings and their use cases
 [find the different settings here](https://github.com/MisterCreator74/Arma-3-Project-CombinedArms/wiki/Settings)
 
 ***
