@@ -39,6 +39,7 @@ with the unfinished alpha versions, not all GroupTypes which should be usable wi
 
 infantry
 mechanized infantry - not implemented with v1.1.6
+
 CAS - partly implemented with v1.1.6 
 
 tank - partly implemented with v1.1.6 
