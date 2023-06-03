@@ -35,7 +35,7 @@ after PCA is successfully installed into your main missions folders and all sett
 ***
 # Available GroupTypes
 
-with the unfinished alpha versions not all GroupTypes which should be usable will be integrated
+with the unfinished alpha versions, not all GroupTypes which should be usable will be integrated
 
 infantry
 mechanized infantry - not implemented with v1.1.6
